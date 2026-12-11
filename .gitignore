@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated reports and extracted artifacts
+reports/*
+reports_*/
+extracted_files/*
+extracted_files_*/
+!reports/.gitkeep
+!extracted_files/.gitkeep
+*.pdf
+*.csv
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
